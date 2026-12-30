@@ -1,0 +1,4 @@
+{"state_id":"002_A_before","history_id":"002_A","phase":"before","cutoff_message_id":"m6","question_ids":["q_affected","q_unaffected","q_choice"]}
+{"state_id":"002_A_after","history_id":"002_A","phase":"after","cutoff_message_id":"m8","question_ids":["q_affected","q_unaffected","q_choice"]}
+{"state_id":"002_B_before","history_id":"002_B","phase":"before","cutoff_message_id":"m6","question_ids":["q_affected","q_unaffected","q_choice"]}
+{"state_id":"002_B_after","history_id":"002_B","phase":"after","cutoff_message_id":"m8","question_ids":["q_affected","q_unaffected","q_choice"]}
